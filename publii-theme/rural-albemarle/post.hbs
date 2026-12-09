@@ -1,0 +1,8 @@
+{{> head}}
+<main id="main">
+  {{#post}}
+    <div class="page-hero"><div class="wrap"><p class="eyebrow dark-eyebrow">ALLIANCE UPDATES</p><h1>{{title}}</h1><p><time datetime="{{date createdAt 'YYYY-MM-DD'}}">{{date createdAt}}</time></p></div></div>
+    <article class="wrap content">{{{text}}}</article>
+  {{/post}}
+</main>
+{{> footer}}

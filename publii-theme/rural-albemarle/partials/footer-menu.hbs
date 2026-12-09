@@ -1,0 +1,7 @@
+<nav aria-label="Footer navigation">
+  <ul class="site-menu">
+    {{#each items}}
+      <li>{{#if link}}<a href="{{menuUrl}}"{{#if target}} target="{{target}}"{{/if}}{{#if rel}} rel="{{rel}}"{{/if}}>{{label}}</a>{{else}}<span>{{label}}</span>{{/if}}</li>
+    {{/each}}
+  </ul>
+</nav>

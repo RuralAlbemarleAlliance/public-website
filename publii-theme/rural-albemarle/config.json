@@ -1,0 +1,55 @@
+{
+  "name": "Rural Albemarle",
+  "version": "0.1.0",
+  "author": "Rural Albemarle Alliance",
+  "supportedFeatures": {
+    "pages": true,
+    "blockEditor": true,
+    "tagPages": false,
+    "tagsList": false,
+    "authorPages": false,
+    "searchPage": false,
+    "errorPage": false
+  },
+  "renderer": {
+    "createContentStructure": true,
+    "createAuthorPages": false,
+    "createTagPages": false,
+    "renderRelatedPosts": false,
+    "renderSimilarPosts": false,
+    "renderPrevNextPosts": false
+  },
+  "menus": {
+    "mainMenu": "Main menu",
+    "footerMenu": "Footer menu"
+  },
+  "pageTemplates": {
+    "home": "Alliance homepage"
+  },
+  "customConfig": [
+    { "name": "heroEyebrow", "label": "Hero eyebrow", "group": "Homepage", "type": "text", "value": "ROOTED IN ALBEMARLE COUNTY, VIRGINIA" },
+    { "name": "heroTitle", "label": "Hero heading", "group": "Homepage", "type": "text", "value": "Keep rural Albemarle" },
+    { "name": "heroEmphasis", "label": "Hero heading, emphasized ending", "group": "Homepage", "type": "text", "value": "rural." },
+    { "name": "heroText", "label": "Hero introduction", "group": "Homepage", "type": "textarea", "value": "Healthy land. Clean water. Strong communities. Let’s protect what makes this place home." },
+    { "name": "actionPage", "label": "Get involved page", "group": "Homepage", "type": "pages-dropdown", "multiple": false, "value": "" },
+    { "name": "issuePage", "label": "The issue page", "group": "Homepage", "type": "pages-dropdown", "multiple": false, "value": "" },
+    { "name": "aboutPage", "label": "About page", "group": "Homepage", "type": "pages-dropdown", "multiple": false, "value": "" },
+    { "name": "introEyebrow", "label": "Introduction eyebrow", "group": "Homepage", "type": "text", "value": "A COMMUNITY FOR THE LAND" },
+    { "name": "introTitle", "label": "Introduction heading", "group": "Homepage", "type": "text", "value": "Our future is" },
+    { "name": "introEmphasis", "label": "Introduction heading, emphasized ending", "group": "Homepage", "type": "text", "value": "in our hands." },
+    { "name": "valuesEyebrow", "label": "Values eyebrow", "group": "Homepage", "type": "text", "value": "WHAT WE STAND FOR" },
+    { "name": "valuesTitle", "label": "Values heading", "group": "Homepage", "type": "text", "value": "A place worth" },
+    { "name": "valuesEmphasis", "label": "Values heading, emphasized ending", "group": "Homepage", "type": "text", "value": "standing up for." },
+    { "name": "valuesIntro", "label": "Values introduction", "group": "Homepage", "type": "textarea", "value": "We’re bringing neighbors together around the things we share." },
+    { "name": "landTitle", "label": "First value heading", "group": "Homepage", "type": "text", "value": "Our rural character" },
+    { "name": "landText", "label": "First value text", "group": "Homepage", "type": "textarea", "value": "Keep the landscapes and communities that make Albemarle distinctive at the heart of local decisions." },
+    { "name": "waterTitle", "label": "Second value heading", "group": "Homepage", "type": "text", "value": "Our shared water" },
+    { "name": "waterText", "label": "Second value text", "group": "Homepage", "type": "textarea", "value": "Support careful stewardship of the streams, rivers, and groundwater we all rely on." },
+    { "name": "communityTitle", "label": "Third value heading", "group": "Homepage", "type": "text", "value": "Our neighbors" },
+    { "name": "communityText", "label": "Third value text", "group": "Homepage", "type": "textarea", "value": "Make room for informed participation in decisions that affect our communities and their future." },
+    { "name": "ctaEyebrow", "label": "Closing section eyebrow", "group": "Homepage", "type": "text", "value": "THE FUTURE IS A SHARED EFFORT" },
+    { "name": "ctaTitle", "label": "Closing heading", "group": "Homepage", "type": "text", "value": "Good things grow" },
+    { "name": "ctaEmphasis", "label": "Closing heading, emphasized ending", "group": "Homepage", "type": "text", "value": "when we stand together." },
+    { "name": "ctaText", "label": "Closing text", "group": "Homepage", "type": "text", "value": "There’s room for every neighbor in this work." }
+  ]
+}

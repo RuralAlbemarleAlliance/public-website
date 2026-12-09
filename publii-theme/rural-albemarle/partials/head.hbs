@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="{{@website.language}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{#if title}}{{title}}{{else}}{{@website.name}}{{/if}}</title>
+  {{metaDescription}}
+  {{metaRobots}}
+  {{{publiiHead}}}
+  {{canonicalLink}}
+  {{feedLink}}
+  {{socialMetaTags}}
+  <link rel="stylesheet" href="{{@website.assetsUrl}}/css/main.css">
+  {{jsonLD}}
+  {{{@headCustomCode}}}
+</head>
+<body>
+  {{{@bodyCustomCode}}}
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="{{@website.url}}"><span class="brand-mark" aria-hidden="true">✳</span><span>Rural Albemarle<br><strong>Alliance</strong></span></a>
+      {{#if menus.mainMenu}}{{> menu menus.mainMenu}}{{/if}}
+    </div>
+  </header>
