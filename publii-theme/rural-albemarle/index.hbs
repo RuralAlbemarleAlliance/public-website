@@ -3,7 +3,7 @@
   <div class="page-hero"><div class="wrap"><p class="eyebrow dark-eyebrow">THE LATEST FROM THE ALLIANCE</p><h1>Updates</h1><p>News, meeting information, and opportunities to make your voice heard.</p></div></div>
   <div class="wrap content">
     {{#each posts}}
-      <article class="resource"><p><time datetime="{{date createdAt 'YYYY-MM-DD'}}">{{date createdAt}}</time></p><h2><a href="{{url}}">{{title}}</a></h2>{{{excerpt}}}<a class="arrow-link" href="{{url}}">Read update <span aria-hidden="true">↗</span></a></article>
+      <article class="resource"><p><time datetime="{{date createdAt 'YYYY-MM-DD'}}">{{date createdAt}}</time></p><h2><a href="{{url}}">{{title}}</a></h2>{{{excerpt}}}<a class="arrow-link" href="{{url}}">Read update <span aria-hidden="true">↗&#xFE0E;</span></a></article>
     {{else}}
       <p>Updates are coming. Check back for news and upcoming opportunities to participate.</p>
     {{/each}}
